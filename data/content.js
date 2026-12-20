@@ -243,7 +243,14 @@ const wavesData = {
     "mechanical_waves": {
         title: "גלים מכניים",
         summary: "<p>יסודות תנועת גלים במרחב.</p>",
-        presentations: [], exercises: [], exams: [],
+        presentations: [
+            {
+                title: "מצגת שבוע 1: פולסים חד־ממדיים (PDF)",
+                link: "files/waves/week1-1d-pulses.pdf",
+                note: "מהו גל, פולס רוחב ופולס אורך, תיאור גרפי y(x) ו־y(t), מהירות, אנרגיה, החזרה ומעבר בין תווכים."
+            }
+        ],
+        exercises: [], exams: [],
         videos: [
             { title: "התנהגות גלים במעבר בין תווכים", embed: '<iframe src="https://www.youtube.com/embed/InIApf8s1KA" frameborder="0" allowfullscreen></iframe>' }
         ],
